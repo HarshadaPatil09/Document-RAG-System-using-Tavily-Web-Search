@@ -1,0 +1,33 @@
+[project]
+name = "document-chatbot"
+version = "0.1.0"
+description = "Document RAG"
+authors = [
+    { name = "harshada.patil-coditas", email = "harshada.patil@coditas.com" }
+]
+requires-python = ">=3.10,<3.13"
+package-mode = false
+
+dependencies = [
+    "sqlalchemy (>=2.0.44,<3.0.0)",
+    "pydantic-settings (>=2.12.0,<3.0.0)",
+    "fastapi (>=0.121.3,<0.122.0)",
+    "pgvector (>=0.4.1,<0.5.0)",
+    "passlib (>=1.7.4,<2.0.0)",
+    "pandas (>=2.3.3,<3.0.0)",
+    "uvicorn[standard] (>=0.38.0,<0.39.0)",
+    "psycopg2 (>=2.9.11,<3.0.0)",
+    "pyjwt (>=2.10.1,<3.0.0)",
+    "sentence-transformers (>=5.1.2,<6.0.0)",
+    "groq (>=0.36.0,<0.37.0)",
+    "tavily-python (>=0.7.13,<0.8.0)",
+    "fastembed (>=0.7.3,<0.8.0)",
+    "pydantic[email] (>=2.12.4,<3.0.0)",
+    "pypdf (>=6.3.0,<7.0.0)",
+    "python-multipart (>=0.0.20,<0.0.21)",
+    "argon2-cffi (>=25.1.0,<26.0.0)"
+]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
